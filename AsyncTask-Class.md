@@ -14,7 +14,7 @@ The primary purpose of the `AsyncTask` class is to provide developers with a con
 
 3. **Configuration Options**: Provides options for configuring task execution, including setting the maximum execution time and handling user aborts.
 
-4. **Waiting and Execution Methods**: Offers methods for waiting for task completion (`await`) and executing tasks asynchronously (`executeAsyncBuffer`).
+4. **Awaiting and Execution Methods**: Offers methods for awaiting for task completion and executing tasks asynchronously with (`await`) method.
 
 5. **Support for Asynchronous Execution**: Supports execution of tasks in the background by creating temporary execution files and sending HTTP requests to asynchronous execution processes.
 
